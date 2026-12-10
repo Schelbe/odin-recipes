@@ -57,7 +57,7 @@ body.recipe-page {
 
 .recipe-split {
     display: grid;
-    grid-template-columns: clamp(36rem, 32%, 28rem) minmax(0, 1fr);
+    grid-template-columns: clamp(15rem, 32%, 36rem) minmax(0, 1fr);
     min-height: 100vh;
 }
 
