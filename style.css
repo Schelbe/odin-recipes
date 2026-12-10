@@ -38,13 +38,75 @@ body {
     object-fit: cover;
 }
 
-.recipe-card span {
+.recipe-card span,
+.recipe-card figcaption {
     display: block;
     padding: 0.875rem;
     font-weight: bold;
 }
 
-.recipe-card:hover span,
-.recipe-card:focus-visible span {
+a.recipe-card:hover span,
+a.recipe-card:focus-visible span {
     text-decoration: underline;
+}
+
+body.recipe-page {
+    max-width: none;
+    margin: 0;
+}
+
+.recipe-split {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    min-height: 100vh;
+}
+
+.recipe-split-media,
+.recipe-split-content {
+    display: grid;
+    align-content: center;
+    padding: clamp(1.5rem, 5vw, 4rem);
+}
+
+.recipe-split-media {
+    justify-items: center;
+    gap: 1rem;
+    background-color: #f4eee7;
+}
+
+.recipe-split-media .recipe-card {
+    width: 100%;
+    max-width: 32rem;
+    height: auto;
+    margin: 0;
+}
+
+.recipe-note {
+    padding: 1rem;
+    text-align: start;
+    overflow-wrap: anywhere;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
+.recipe-note p {
+    margin: 0;
+}
+
+.recipe-split-content {
+    justify-items: start;
+    text-align: start;
+}
+
+.recipe-split-content p {
+    max-width: 44ch;
+    line-height: 1.6;
+}
+
+@media (max-width: 42rem) {
+    .recipe-split {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
 }
