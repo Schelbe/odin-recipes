@@ -1,4 +1,44 @@
-.recipe {
-    list-style-type: none;
-    padding-inline-start: 0;
+.recipe-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+}
+
+.recipe-list > li {
+    flex: 0 1 15rem;
+    min-width: 0;
+}
+
+.recipe-card {
+    display: block;
+    box-sizing: border-box;
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid #ddd;
+    border-radius: 0.75rem;
+    background-color: #fff;
+    color: #222;
+    text-align: center;
+    text-decoration: none;
+}
+
+.recipe-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.recipe-card span {
+    display: block;
+    padding: 0.875rem;
+    font-weight: bold;
+}
+
+.recipe-card:hover span,
+.recipe-card:focus-visible span {
+    text-decoration: underline;
 }
